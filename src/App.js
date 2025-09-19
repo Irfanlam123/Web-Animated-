@@ -63,7 +63,7 @@ function App() {
       </section>
 
       <div className="flex justify-center items-center bg-blue-400">
-        Here is Documentation Link:  <a href="https://docs.google.com/document/d/1F6f0NgOks8zArrC0SEmdAdRflSmHXHls2pDE5hktdqs/edit?tab=t.0" target="_blank">Visit</a>
+        Here is Documentation Link:  <a href="https://docs.google.com/document/d/1F6f0NgOks8zArrC0SEmdAdRflSmHXHls2pDE5hktdqs/edit?usp=sharing" target="_blank">Visit</a>
 
       </div>
     </div>
